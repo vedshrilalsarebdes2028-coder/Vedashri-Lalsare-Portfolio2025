@@ -1,0 +1,383 @@
+/* --- Color Variables --- */
+
+    /* Custom styles based on your portfolio design */
+    :root {
+        --color-hot-pink: #ff69b4; /* Bright Pink */
+        --color-light-pink-bg: #fde2e6; /* Very Light Pink/Off-White for body */
+        --color-pink-pill: #fde2e6; /* Lightest pink for pill background */
+        --color-text-dark: #333333;
+    }
+
+    /* Style the header wrapper (white background and shadow if needed) */
+    header {
+        background-color: white;
+        /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);  Optional: Add shadow */
+    }
+
+    /* V.design Pill specific styling */
+    .navbar-pill {
+        background-color: var(--color-hot-pink); /* Use the hot pink color for background */
+        color: white; /* White text on hot pink */
+        padding: 0.25rem 0.75rem;
+        border-radius: 9999px; /* Fully rounded pill */
+        border: none; /* Remove border if you want a cleaner look */
+        font-weight: 700;
+        font-size: 0.85rem;
+        position: fixed;
+    }
+
+    /* Ensure navigation links match your style */
+    .nav-link {
+        color: var(--color-text-dark); /* Default dark text */
+        font-weight: 500;
+    }
+    .nav-link:hover {
+        color: var(--color-hot-pink); /* Pink on hover */
+    }
+
+    /* The max-w-7xl div ensures the content doesn't stretch too wide */
+    .max-w-7xl {
+        max-width: 80rem; /* Adjust if your container size is different */
+    }
+
+/* --- Global Styles --- */
+body {
+    font-family: 'Source Serif Pro', serif; 
+    background-color: var(--color-pink-background); 
+    color: var(--color-text-dark);
+    margin: 0;
+    padding: 0;
+}
+
+/* This pink block covers HOME, ABOUT ME, and the MY WORKS TITLE */
+.pink-background-wrapper {
+    background-color: var(--color-pink-background);
+}
+
+/* ====================================================== */
+/* === FONT IMPLEMENTATION (Kalam for Handwritten titles) === */
+/* ====================================================== */
+
+.welcome-text, .my-works-title, .thank-you-text {
+    font-family: 'Kalam', cursive; 
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--color-text-dark);
+}
+.welcome-text {
+    font-size: 90px; 
+}
+.my-works-title, .thank-you-text {
+    font-size: 48px; 
+}
+.designer-name {
+    font-family: 'Kalam', cursive;
+    font-size: 32px;
+    font-weight: 700;
+}
+.about-me-title, .work-title, .tools-title {
+    font-family: 'Kalam', cursive;
+    font-weight: 700;
+    font-size: 1.8rem; 
+}
+
+/* Star Colors and Icons */
+.text-gold { color: var(--color-gold-star); }
+.small-star::before {
+    content: "✶"; 
+    font-size: 0.8rem;
+    color: var(--color-hot-pink);
+}
+.large-star::before {
+    content: "✶"; 
+    font-size: 1.5rem;
+    color: var(--color-hot-pink);
+}
+
+/* --- Header/Navbar --- */
+.header-nav {
+    background-color: var(--color-offwhite-card); 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.nav-link {
+    font-family: 'Source Serif Pro', serif; 
+    color: var(--color-text-dark) !important;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 0.5rem 0.75rem;
+    transition: color 0.3s;
+}
+.nav-link:hover {
+    color: var(--color-hot-pink) !important;
+}
+.design-pill {
+    background-color: var(--color-hot-pink);
+    color: white;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+/* --- Profile Photo in Hero Section --- */
+.profile-hero-img {
+    width: 100%;
+    max-width: 250px; 
+    height: 250px;
+    object-fit: cover;
+    border-radius: 40px; 
+    border: 5px solid var(--color-offwhite-card); 
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- ABOUT ME Section Adjustments --- */
+.about-me-title-wrapper {
+    text-align: center;
+    position: relative;
+    top: 15px; 
+    z-index: 10;
+}
+.about-me-title {
+    background-color: var(--color-offwhite-card);
+    border: 2px solid var(--color-border);
+    border-radius: 50px;
+    font-size: 1.2rem; 
+}
+
+/* Main Card Styling */
+.about-me-card {
+    background-color: var(--color-offwhite-card);
+    border: 2px solid var(--color-border);
+    border-radius: 20px; 
+    box-shadow: 8px 8px 0px rgba(255, 105, 180, 0.3); /* Soft pink shadow */
+    padding-top: 4rem !important; 
+}
+
+/* Intro Text Block */
+.intro-text-block {
+    background-color: var(--color-pink-background);
+    border-radius: 15px;
+    padding: 1.5rem 2rem;
+    font-size: 1.15rem; 
+    margin-bottom: 2rem !important; 
+}
+
+/* Section boxes inside the card */
+.section-box {
+    background-color: var(--color-pink-background);
+    border-radius: 15px;
+    padding: 1rem;
+    height: 100%; 
+}
+.section-title {
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    color: var(--color-hot-pink); 
+}
+
+/* Tools Box */
+.tools-box {
+    background-color: var(--color-pink-background);
+    border-radius: 15px;
+    padding: 1rem;
+    width: 100%;
+    text-align: center !important; 
+}
+.tools-title {
+    font-size: 0.9rem;
+    margin-bottom: 0;
+    color: var(--color-hot-pink);
+    font-weight: 700;
+    display: inline-block;
+}
+
+.section-content {
+    font-weight: 400;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+.softskills-list li {
+    line-height: 1.2;
+    margin-bottom: 0.2rem;
+}
+
+
+/* --- My Works Section --- */
+
+/* This wrapper provides the light gray background for the work cards only. */
+.works-outer-wrapper {
+    background-color: var(--color-offwhite-section); 
+    padding-top: 5rem; 
+    padding-bottom: 5rem; 
+    margin-top: 0;
+}
+
+/* MY WORKS Card Styling */
+.work-card {
+    background-color: var(--color-offwhite-card);
+    border: 1px solid var(--color-border);
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    height: 100%; 
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.work-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(255, 105, 180, 0.4);
+}
+
+.work-title {
+    font-size: 1.4rem;
+    margin-bottom: 0;
+}
+.work-tag, .work-year {
+    font-family: 'Source Serif Pro', serif;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 0.2rem 0.5rem;
+    border-radius: 5px;
+    color: white;
+    text-transform: uppercase;
+}
+.work-year {
+    background-color: #999;
+    margin-left: 0.25rem;
+}
+.poster-tag { background-color: #8cde8c; } /* Green */
+.book-tag { background-color: #79a6e6; } /* Blue */
+.zine-tag { background-color: #ffaa55; } /* Orange */
+
+.image-container {
+    background-color: var(--color-offwhite-section); 
+    border-radius: 8px;
+    padding: 10px; 
+}
+
+.work-img {
+    width: 100%;
+    height: 250px; 
+    object-fit: contain; /* Ensures the whole image is visible without cropping */
+    background-color: white; 
+    border-radius: 5px;
+}
+
+/* 'View All Works' button style */
+.btn-view-all, .btn-contact {
+    background-color: var(--color-hot-pink);
+    border-color: var(--color-hot-pink);
+    color: white;
+    font-weight: bold;
+    border-radius: 50px;
+    text-transform: uppercase;
+    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2); 
+    transition: background-color 0.3s, transform 0.1s;
+}
+.btn-view-all:hover, .btn-contact:hover {
+    background-color: #ff85c1; /* Slightly lighter pink on hover */
+    color: white;
+    transform: translateY(-1px);
+}
+.btn-contact {
+    font-size: 1.1rem;
+}
+
+/* --- Footer/Contact Section --- */
+.footer-section {
+    background-color: var(--color-pink-background);
+    margin-top: 0 !important; 
+}
+.footer-content-padding {
+    padding-top: 5rem; 
+    padding-bottom: 3rem; 
+}
+.contact-link {
+    color: var(--color-text-dark);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+.contact-link:hover {
+    color: var(--color-hot-pink);
+}
+
+
+/* Specific styles for extended project pages (used in all project HTML files) */
+.project-card-wrapper {
+    background-color: var(--color-pink-background);
+    padding: 5rem 0;
+    min-height: 100vh;
+}
+.project-card {
+    background-color: var(--color-offwhite-card);
+    border: 2px solid var(--color-border);
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: 8px 8px 0px rgba(255, 105, 180, 0.3);
+}
+.project-title-extended {
+    font-family: 'Kalam', cursive;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.project-tag-extended {
+    background-color: var(--color-hot-pink);
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+.project-image-preview {
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Responsiveness --- */
+@media (max-width: 1200px) {
+    .welcome-text { font-size: 72px; }
+}
+
+@media (max-width: 992px) {
+    .welcome-text { font-size: 60px; }
+    .designer-name { font-size: 24px; }
+    .my-works-title, .thank-you-text { font-size: 36px; }
+    .project-title-extended { font-size: 2rem; }
+    .profile-hero-img { 
+        max-width: 180px; 
+        height: 180px; 
+        margin-bottom: 1.5rem; 
+    }
+    .about-me-card .row { flex-direction: column; }
+    .contact-info span { display: block; margin-bottom: 0.5rem; }
+    .large-star { display: none; }
+    .intro-text-block { padding: 1rem; }
+    .text-start.text-md-center { text-align: center !important; }
+    .works-outer-wrapper { padding-top: 3rem; padding-bottom: 3rem; }
+    .footer-content-padding { padding-top: 3rem; padding-bottom: 2rem; }
+    .project-card { padding: 2rem; }
+    .project-image-preview { max-width: 300px; }
+}
+
+@media (max-width: 576px) {
+    .welcome-text { font-size: 40px; }
+    .designer-name { font-size: 20px; }
+    .my-works-title, .thank-you-text { font-size: 30px; }
+    .project-title-extended { font-size: 1.5rem; }
+    .header-nav nav { display: flex !important; flex-direction: column; align-items: center; }
+    .nav-link { margin: 0.25rem 0 !important; }
+    .design-pill { margin-top: 0.5rem; }
+    .about-me-card { padding: 1.5rem !important; padding-top: 2.5rem !important;}
+    .work-img { height: 150px; }
+    .tools-box { text-align: left !important; }
+    .project-card { padding: 1rem; }
+}

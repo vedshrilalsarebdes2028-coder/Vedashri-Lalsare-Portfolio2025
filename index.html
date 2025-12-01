@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vedashri Lalsare - Portfolio</title>
+    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles based on the provided design */
+        :root {
+            --primary-pink: #fde2e6; /* Light pink background */
+            --accent-pink: #ff69b4; /* Bright pink for buttons/accents */
+            --main-text: #333333; /* Dark text */
+            --light-green: #ffffff; /* Light green for card background */
+            --border-color: #5d5d5d; /* Dark border color for cards */
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--primary-pink);
+            color: var(--main-text);
+            min-height: 100vh;
+        }
+
+        /* Custom font for titles/headers */
+        .title-font {
+            font-family: 'Kalam', cursive;
+            font-weight: 700;
+        }
+
+        .card-shadow {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05), 0 6px 20px rgba(0, 0, 0, 0.02);
+        }
+
+        .section-box {
+            background-color: var(--light-green);
+            border: 2px solid var(--border-color);
+            padding: 2.5rem;
+            border-radius: 1.5rem;
+        }
+
+        .work-card-content {
+            min-height: 250px; /* Ensure visual consistency */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f7f7f7;
+        }
+
+        .work-image {
+            width: 100%;
+            height: 100%;
+            object-fit: contain; /* Set to 'contain' to show the full image */
+            border-radius: 0.5rem;
+        }
+
+        .button-primary {
+            background-color: var(--accent-pink);
+            color: white;
+            font-weight: bold;
+            padding: 0.75rem 2rem;
+            border-radius: 9999px;
+            transition: transform 0.2s;
+        }
+
+        .button-primary:hover {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .section-box {
+                padding: 1.5rem;
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- Navbar --><main class="max-w-7xl mx-auto">
+    <header class="flex justify-center w-full bg-white border-b border-gray-100 sticky top-0 z-10 mb-16  rounded-full"> 
+        <div class="flex justify-between items-center max-w-7xl w-full mx-auto py-4 px-4 sm:px-6  px-8">
+            <nav class="flex space-x-8 text-lg font-medium text-gray-800">
+                <a href="#home" class="nav-link hover:text-pink-600 transition duration-150">HOME</a>
+                <a href="#works" class="nav-link hover:text-pink-600 transition duration-150">MY WORKS</a>
+                <a href="#contact" class="nav-link hover:text-pink-600 transition duration-150">CONTACT</a>
+            </nav>
+            
+            <div class="bg-pink-100 px-3 py-1 rounded-full text-sm font-semibold text-pink-600 border border-pink-400 navbar-pill">
+                V.design
+            </div>
+        </div>
+    </header>
+
+
+    </main>
+
+    <main class="max-w-7xl mx-auto">
+        <!-- Hero/Welcome Section --><section id="home" class="text-center mb-24 md:text-left md:flex md:items-start md:justify-between">
+            <div class="md:w-3/5">
+                <h1 class="title-font text-5xl sm:text-7xl lg:text-9xl leading-none tracking-tight mb-4">
+                WELCOME <br> TO MY <br> PORTFOLIO
+                </h1>
+                <p class="text-xl font-medium flex items-center justify-center md:justify-start">
+                    <span class="text-yellow-500 mr-2 text-2xl">★</span> Vedashri Lalsare <span class="text-yellow-500 ml-2 text-2xl">★</span>
+                </p>
+            </div>
+            <!-- Profile Image --><div class="mt-8 md:mt-0 md:w-2/5 flex justify-center md:justify-end">
+                <img src="myphoto.jpg"
+                     alt="Vedashri Lalsare Profile"
+                     class="w-70 h-85 object-cover rounded-[2rem] card-shadow border-4 border-white"
+                     onerror="this.onerror=null; this.src='https://placehold.co/256x320/ffc0cb/333333?text=Profile+Pic';"
+                >
+            </div>
+        </section>
+
+        <!-- About Me Section --><section class="mb-24">
+            <div class="section-box mx-auto">
+                <div class="text-center mb-8">
+                    <span class="inline-block px-6 py-2 rounded-full border-2 border-current font-bold text-xl bg-white">
+                        ABOUT ME
+                    </span>
+                </div>
+                
+                <p class="text-center text-xl font-medium mb-8 p-4 bg-pink-100 rounded-xl flex items-center justify-center">
+                    <span class="text-pink-500 text-3xl mr-4 transform rotate-180">✲</span>
+                    Hi, I'm a designer who weaves empathy, storytelling, and problem-solving into every
+                    creation crafting experiences that speak to both heart and mind.
+                    <span class="text-pink-500 text-3xl ml-4">✲</span>
+                </p>
+
+                <div class="grid about-grid md:grid-cols-3 gap-6 text-sm font-medium">
+                    <!-- Education --><div class="p-4 rounded-xl bg-pink-200 ">
+                        <h3 class="flex items-center text-lg font-bold mb-2 text-pink-700">
+                            <span class="text-yellow-500 mr-2">★</span> EDUCATION -
+                        </h3>
+                        <p class="font-bold">ATLAS SKILLTECH UNIVERSITY, MUMBAI</p>
+                        <p>(Communication Design, 2024-2028)</p>
+                    </div>
+
+                    <!-- Experience --><div class="p-4 rounded-xl bg-pink-200">
+                        <h3 class="flex items-center text-lg font-bold mb-2 text-pink-700">
+                            <span class="text-yellow-500 mr-2">★</span> EXPERIENCE -
+                        </h3>
+                        <p class="font-bold">2024 - FREELANCE</p> 
+                        <p>(Designs for social media, branding, merch, editing)</p>
+                        <p class="font-bold">2025 - INTERNSHIP</p>
+                        <p>(DSA member at DESIGNARE)</p>
+                    </div>
+
+                    <!-- Softskills --><div class="p-4 rounded-xl bg-pink-200">
+                        <h3 class="flex items-center text-lg font-bold mb-2 text-pink-700">
+                            <span class="text-yellow-500 mr-2">★</span> SOFTSKILLS -
+                        </h3>
+                        <ul  class="list-none space-y-1" >
+                            <li>Problem solving</li>
+                            <li>Critical thinking</li>
+                            <li>Narrative thinking</li>
+                            <li>Visual empathy</li>
+                            <li>Storytelling</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tools --><div class="mt-6 p-4 rounded-xl bg-pink-100 text-center">
+                    <h3 class="flex items-center justify-center text-lg font-bold text-pink-700">
+                        <span class="text-yellow-500 mr-2">★</span> TOOLS <span class="text-yellow-500 mr-2">★</span>
+                    </h3>
+                    <p class="font-bold">Photoshop, Illustrator, Procreate, Canva</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- My Works Section --><section id="works" class="text-center mb-24">
+            <h2 class="title-font text-5xl mb-12">MY WORKS</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-4">
+
+                <!-- Work Item 1: Infographic (smartmockups_m445ohc9.jpg) --><div class="p-4 rounded-xl border-2 border-gray-400 bg-white card-shadow">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="title-font text-2xl">Infographic</h3>
+                        <div class="flex space-x-2">
+                            <span class="bg-pink-300 text-pink-800 text-xs font-semibold px-2 py-0.5 rounded-full">POSTER</span>
+                            <span class="bg-gray-200 text-gray-800 text-xs font-semibold px-2 py-0.5 rounded-full">2024</span>
+                        </div>
+                    </div>
+                    <div class="work-card-content rounded-lg border border-gray-200 p-2">
+                       <a href="infoposterdetails.html"> <img src="harrypostermockup.jpg"
+                             alt="Harry Potter Infographic Poster"
+                             class="work-image"
+                             onerror="this.onerror=null; this.src='https://placehold.co/300x400/eeeeee/333333?text=Infographic+Project';"
+                        > </a>
+                    </div>
+                </div>
+
+                <!-- Work Item 2: Composite (smartmockups_m44javmr.jpg) --><div class="p-4 rounded-xl border-2 border-gray-400 bg-white card-shadow">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="title-font text-2xl">Composite</h3>
+                        <div class="flex space-x-2">
+                            <span class="bg-pink-300 text-pink-800 text-xs font-semibold px-2 py-0.5 rounded-full">POSTER</span>
+                            <span class="bg-gray-200 text-gray-800 text-xs font-semibold px-2 py-0.5 rounded-full">2024</span>
+                        </div>
+                    </div>
+                    <div class="work-card-content rounded-lg border border-gray-200 p-2">
+                        <a href="girlposterdetails.html"> <img src="girlmockup.jpg"
+                             alt="WHO CARES! Composite Poster"
+                             class="work-image"
+                             onerror="this.onerror=null; this.src='https://placehold.co/300x400/eeeeee/333333?text=Composite+Project';"
+                        > </a>
+                    </div>
+                </div>
+
+                <!-- Work Item 3: Recipe Book (image_bea717.jpg) --><div class="p-4 rounded-xl border-2 border-gray-400 bg-white card-shadow">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="title-font text-2xl">Recipe Book</h3>
+                        <div class="flex space-x-2">
+                            <span class="bg-blue-300 text-blue-800 text-xs font-semibold px-2 py-0.5 rounded-full">BOOK</span>
+                            <span class="bg-gray-200 text-gray-800 text-xs font-semibold px-2 py-0.5 rounded-full">2025</span>
+                        </div>
+                    </div>
+                    <div class="work-card-content rounded-lg border border-gray-200 p-2">
+                       <a href="bookdetails.html"> <img src="bookmockup.png"
+                             alt="Midnight Cravings Recipe Book"
+                             class="work-image"
+                             onerror="this.onerror=null; this.src='https://placehold.co/300x400/eeeeee/ff69b4?text=Recipe+Book+Cover';"
+                        > </a>
+                    </div>
+                </div>
+
+                <!-- Work Item 4: Photography/Zine (image_bea681.jpg) --><div class="p-4 rounded-xl border-2 border-gray-400 bg-white card-shadow">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="title-font text-2xl">Photography</h3>
+                        <div class="flex space-x-2">
+                            <span class="bg-blue-300 text-blue-800 text-xs font-semibold px-2 py-0.5 rounded-full">ZINE</span>
+                            <span class="bg-gray-200 text-gray-800 text-xs font-semibold px-2 py-0.5 rounded-full">2025</span>
+                        </div>
+                    </div>
+                    <div class="work-card-content rounded-lg border border-gray-200 p-2">
+                        <a href="zinedetails.html"><img src="zinemockup.png"
+                             alt="Echoes of Emptiness Zine"
+                             class="work-image"
+                             onerror="this.onerror=null; this.src='https://placehold.co/300x400/eeeeee/ff69b4?text=Zine+Mockup';"
+                        > </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Removed "VIEW ALL WORKS" button as requested --><!-- <button class="button-primary mt-12 text-lg">
+                VIEW ALL WORKS
+            </button> --></section>
+
+        <!-- Footer/Contact Section --><section id="contact" class="text-center py-20 bg-pink-100 rounded-[2rem] border-2 border-pink-300">
+            <h2 class="title-font text-5xl mb-8 flex items-center justify-center">
+                <span class="text-yellow-500 mr-4 text-3xl">★</span> THANK YOU FOR SCROLLING :) <span class="text-yellow-500 ml-4 text-3xl">★</span>
+            </h2>
+
+            <button class="button-primary mb-12 text-lg">
+                CONTACT ME
+            </button>
+
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-12 text-sm font-medium">
+                <p class="flex items-center">
+                    <span class="text-pink-500 text-xl mr-2">★</span> Instagram: @thetorturedartistdepartment
+                </p>
+                <p class="flex items-center">
+                    Email: vedashrilalsare15@gmail.com <span class="text-pink-500 text-xl ml-2">★</span>
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

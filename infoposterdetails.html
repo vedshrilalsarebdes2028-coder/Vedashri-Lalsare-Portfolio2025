@@ -1,0 +1,115 @@
+
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Potter Infographic - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Custom styles based on the provided design */
+        :root {
+            --primary-pink: #fde2e6; /* Light pink body background */
+            --accent-pink: #f850a4; /* Bright pink for buttons/accents */
+            --main-text: #333333; /* Dark text */
+            --detail-card-bg: #f4eef0; /* Slightly deeper pink for the main card */
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--primary-pink);
+            color: var(--main-text);
+            min-height: 100vh;
+        }
+
+        /* Detail Card Styling */
+        .detail-container {
+            background-color: var(--detail-card-bg); 
+            /* Subtle border and shadow for the main rounded card */
+            border: 2px solid rgba(255, 105, 180, 0.2); 
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Image Border/Padding Container */
+        .image-wrapper {
+            border: 2px solid #ffc0cb; /* Light pink border around the poster image */
+        }
+        
+        /* Software Used Pill Styling */
+        .software-pill {
+            background-color: var(--accent-pink); /* Bright pink */
+            color: white;
+            font-weight: 700;
+        }
+
+        /* Navbar Pill Styling (from previous steps) */
+        .navbar-pill {
+            background-color: var(--accent-pink); 
+            color: white;
+            border: none;
+        }
+        
+        /* Ensures the title text is the correct pink */
+        .project-title {
+            color: var(--accent-pink);
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <header class="flex justify-center w-full bg-white border-b border-gray-100 sticky top-0 z-10 mb-16 rounded-full"> 
+        <div class="flex justify-between items-center max-w-7xl w-full mx-auto py-4 px-4 sm:px-6 lg:px-8">
+            <nav class="flex space-x-8 text-lg font-medium text-gray-800">
+                <a href="index.html#home" class="nav-link hover:text-pink-600 transition duration-150">HOME</a>
+                <a href="index.html#works" class="nav-link hover:text-pink-600 transition duration-150">MY WORKS</a>
+                <a href="index.html#contact" class="nav-link hover:text-pink-600 transition duration-150">CONTACT</a>
+            </nav>
+            
+            <div class="bg-pink-100 px-3 py-1 rounded-full text-sm font-semibold text-pink-600 border border-pink-400 navbar-pill">
+                V.design
+            </div>
+        </div>
+    </header>
+    <main class="max-w-7xl mx-auto px-4">
+        
+        <div class="detail-container rounded-3xl p-8 md:p-12">
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-start">
+                
+                <div class="flex justify-center">
+                    <div class="p-2 rounded-xl image-wrapper">
+                      
+                        <img src="infoposter.jpg" 
+                            alt="Harry Potter Infographic Poster" 
+                            class="w-full h-auto max-w-sm md:max-w-full rounded-lg shadow-md"
+                        >
+                    </div>
+                </div>
+                
+                <div class="flex flex-col">
+                    <h1 class="text-4xl font-extrabold mb-6 project-title">
+                        Harry Potter Movie - Infographic Poster
+                    </h1>
+                    
+                    <p class="text-gray-700 text-lg leading-relaxed mb-10">
+                        For the concept of my poster, I drew direct inspiration from the "Harry Potter" universe, particularly the wizarding newspaper The Daily Prophet. I wanted the design to reflect the magical world while still presenting information clearly, so I adopted a newspaper-style layout to make it engaging and familiar. To strengthen the theme, I included illustrations of key characters and highlighted major plot elements such as the Horcruxes and the Deathly Hallows, including the Elder Wand. This approach ties the poster closely to the movie's narrative while keeping it visually appealing and informative. Overall, the concept blends storytelling and design to recreate the essence of the wizarding world.
+                    </p>
+                    
+                    <div class="mt-auto">
+                        <span class="software-pill text-sm px-5 py-2 rounded-full inline-block tracking-wider uppercase">
+                            SOFTWARES USED - PHOTOSHOP, ILLUSTRATOR
+                        </span>
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+        
+    </main>
+    
+</body>
+</html>     
+    
